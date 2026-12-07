@@ -1,0 +1,18 @@
+# Maven
+target/
+
+# Compilação manual
+out/
+*.class
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Sistema
+.DS_Store
+Thumbs.db
